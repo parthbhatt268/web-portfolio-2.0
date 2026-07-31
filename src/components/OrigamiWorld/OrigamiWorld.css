@@ -4,11 +4,13 @@
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
+  background: radial-gradient(ellipse at 30% 20%, rgba(20,10,40,0.4) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 70%, rgba(10,20,50,0.3) 0%, transparent 50%);
 }
 
 .actor {
   will-change: transform;
-  opacity: 0.85;
+  opacity: 0.9;
 }
 
 .actor svg {
@@ -23,6 +25,6 @@
 
 @media (max-width: 720px) {
   .origami-world {
-    opacity: 0.5;
+    opacity: 0.45;
   }
 }

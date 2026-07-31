@@ -1,37 +1,17 @@
-/* ---------- Design tokens ---------- */
+/* ---------- Design tokens (Space theme — dark only) ---------- */
 :root,
-[data-theme='light'] {
-  --bg: #efe6d6;
-  --bg2: #e7ddc9;
-  --surface: #fbf7ed;
-  --surface2: #f4edcf;
-  --ink: #221e18;
-  --soft: #6e6457;
-  --faint: #9a9082;
-  --line: rgba(34, 30, 24, 0.14);
-  --accent: #c2693f;
-  --accent-ink: #fbf7ed;
-  --shadow: 0 14px 36px rgba(34, 30, 24, 0.1);
-  --crane-light: #fbf7ed;
-  --crane-stroke: rgba(0, 0, 0, 0.2);
-  --crane-fold: rgba(0, 0, 0, 0.18);
-}
-
 [data-theme='dark'] {
-  --bg: #15120e;
-  --bg2: #1b1712;
-  --surface: #211c16;
-  --surface2: #262019;
-  --ink: #f1eadb;
-  --soft: #a89e8d;
-  --faint: #7c7264;
-  --line: rgba(241, 234, 219, 0.13);
-  --accent: #e08a5f;
-  --accent-ink: #15120e;
-  --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
-  --crane-light: #4a3c2e;
-  --crane-stroke: rgba(255, 255, 255, 0.12);
-  --crane-fold: rgba(255, 255, 255, 0.1);
+  --bg: #05050f;
+  --bg2: #0a0a1a;
+  --surface: rgba(15, 15, 35, 0.85);
+  --surface2: rgba(20, 20, 45, 0.8);
+  --ink: #e8e6f0;
+  --soft: #9a96b0;
+  --faint: #6b6880;
+  --line: rgba(140, 130, 200, 0.15);
+  --accent: #7c6cf0;
+  --accent-ink: #ffffff;
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
 }
 
 /* ---------- Reset ---------- */

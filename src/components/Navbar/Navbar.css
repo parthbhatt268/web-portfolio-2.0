@@ -15,14 +15,10 @@
   gap: 24px;
   padding: 10px 20px;
   border-radius: 999px;
-  background: rgba(251, 247, 237, 0.65);
+  background: rgba(10, 10, 25, 0.7);
   border: 1px solid var(--line);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-}
-
-[data-theme='dark'] .nav__bar {
-  background: rgba(33, 28, 22, 0.65);
 }
 
 .nav__brand {
@@ -56,16 +52,18 @@
   gap: 10px;
 }
 
-.nav__theme {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--surface2);
-  color: var(--ink);
-  font-size: 0.8rem;
+.nav__rocky {
+  display: block;
+}
+
+.nav__rocky .rocky-wave {
+  animation: rockyWave 1.2s ease-in-out infinite;
+}
+
+@keyframes rockyWave {
+  0%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(-25deg); }
+  60% { transform: rotate(10deg); }
 }
 
 .nav__toggle {
