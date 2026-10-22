@@ -258,7 +258,7 @@
       "title": "A vscode extension - Console Log with Emoji",
       "description": "Hit Alt + P to insert console.log statements with a random emoji and the filename.",
       "searchName": "console-log-with-emoji",
-      "downloads": "22 installs",
+      "downloads": "500+ installs",
       "version": "0.0.6",
       "image": "src/assets/images/console.gif",
       "marketplaceLink": "https://marketplace.visualstudio.com/items?itemName=console-log-with-emoji.console-log-with-emoji",
